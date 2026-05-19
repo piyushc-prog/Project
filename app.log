@@ -1,0 +1,504 @@
+2026-05-19 10:39:06.795 | ERROR    | app.core.database:initialize_database:53 - Database initialization error: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  database "itt_gpt" does not exist
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-19 10:40:23.744 | ERROR    | app.core.database:initialize_database:53 - Database initialization error: (psycopg2.OperationalError) connection to server at "localhost" (::1), port 5432 failed: FATAL:  database "itt_gpt" does not exist
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-19 10:42:17.492 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 10:42:17.498 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 10:42:41.229 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 10:42:41.241 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 10:42:56.330 | INFO     | app.core.middleware:dispatch:46 - Request: GET / | Client: 127.0.0.1
+2026-05-19 10:42:56.339 | INFO     | app.core.middleware:dispatch:54 - Response: GET / | Status: 200 | Duration: 0.01s
+2026-05-19 10:43:03.582 | INFO     | app.core.middleware:dispatch:46 - Request: GET /docs | Client: 127.0.0.1
+2026-05-19 10:43:03.582 | INFO     | app.core.middleware:dispatch:54 - Response: GET /docs | Status: 200 | Duration: 0.00s
+2026-05-19 10:43:03.730 | INFO     | app.core.middleware:dispatch:46 - Request: GET /openapi.json | Client: 127.0.0.1
+2026-05-19 10:43:03.992 | INFO     | app.core.middleware:dispatch:54 - Response: GET /openapi.json | Status: 200 | Duration: 0.26s
+2026-05-19 10:44:36.821 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 10:44:36.873 | ERROR    | app.core.database:get_db:34 - Database session error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:44:36.873 | ERROR    | app.core.exceptions:sqlalchemy_exception_handler:57 - Database error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:44:36.873 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 409 | Duration: 0.05s
+2026-05-19 10:47:40.459 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 10:47:40.470 | ERROR    | app.core.database:get_db:34 - Database session error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:47:40.472 | ERROR    | app.core.exceptions:sqlalchemy_exception_handler:57 - Database error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:47:40.473 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 409 | Duration: 0.01s
+2026-05-19 10:47:42.016 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 10:47:42.025 | ERROR    | app.core.database:get_db:34 - Database session error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:47:42.028 | ERROR    | app.core.exceptions:sqlalchemy_exception_handler:57 - Database error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:47:42.030 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 409 | Duration: 0.01s
+2026-05-19 10:47:50.322 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 10:47:50.331 | ERROR    | app.core.database:get_db:34 - Database session error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:47:50.334 | ERROR    | app.core.exceptions:sqlalchemy_exception_handler:57 - Database error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:47:50.335 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 409 | Duration: 0.01s
+2026-05-19 10:47:51.418 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 10:47:51.425 | ERROR    | app.core.database:get_db:34 - Database session error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:47:51.425 | ERROR    | app.core.exceptions:sqlalchemy_exception_handler:57 - Database error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:47:51.425 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 409 | Duration: 0.01s
+2026-05-19 10:49:30.175 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 10:49:30.189 | ERROR    | app.core.database:get_db:34 - Database session error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:49:30.191 | ERROR    | app.core.exceptions:sqlalchemy_exception_handler:57 - Database error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:49:30.191 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 409 | Duration: 0.02s
+2026-05-19 10:49:31.077 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 10:49:31.083 | ERROR    | app.core.database:get_db:34 - Database session error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:49:31.084 | ERROR    | app.core.exceptions:sqlalchemy_exception_handler:57 - Database error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:49:31.084 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 409 | Duration: 0.01s
+2026-05-19 10:49:31.324 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 10:49:31.331 | ERROR    | app.core.database:get_db:34 - Database session error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:49:31.333 | ERROR    | app.core.exceptions:sqlalchemy_exception_handler:57 - Database error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:49:31.334 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 409 | Duration: 0.01s
+2026-05-19 10:49:31.500 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 10:49:31.507 | ERROR    | app.core.database:get_db:34 - Database session error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:49:31.508 | ERROR    | app.core.exceptions:sqlalchemy_exception_handler:57 - Database error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:49:31.509 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 409 | Duration: 0.01s
+2026-05-19 10:49:31.742 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 10:49:31.749 | ERROR    | app.core.database:get_db:34 - Database session error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:49:31.750 | ERROR    | app.core.exceptions:sqlalchemy_exception_handler:57 - Database error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 10:49:31.751 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 409 | Duration: 0.01s
+2026-05-19 10:50:10.568 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 10:50:10.686 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 10:50:10.690 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 10:51:38.651 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 10:51:38.671 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 10:51:59.815 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 10:51:59.872 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 10:52:13.073 | INFO     | app.core.middleware:dispatch:46 - Request: GET / | Client: 127.0.0.1
+2026-05-19 10:52:13.078 | INFO     | app.core.middleware:dispatch:54 - Response: GET / | Status: 200 | Duration: 0.01s
+2026-05-19 10:52:23.390 | INFO     | app.core.middleware:dispatch:46 - Request: GET /docs | Client: 127.0.0.1
+2026-05-19 10:52:23.390 | INFO     | app.core.middleware:dispatch:54 - Response: GET /docs | Status: 200 | Duration: 0.00s
+2026-05-19 10:52:23.521 | INFO     | app.core.middleware:dispatch:46 - Request: GET /openapi.json | Client: 127.0.0.1
+2026-05-19 10:52:23.809 | INFO     | app.core.middleware:dispatch:54 - Response: GET /openapi.json | Status: 200 | Duration: 0.29s
+2026-05-19 10:52:36.083 | INFO     | app.core.middleware:dispatch:46 - Request: GET /users | Client: 127.0.0.1
+2026-05-19 10:52:36.162 | INFO     | app.core.middleware:dispatch:54 - Response: GET /users | Status: 200 | Duration: 0.08s
+2026-05-19 10:53:19.343 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 10:53:19.368 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 10:53:19.368 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 10:53:33.000 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 10:53:33.016 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 10:53:33.016 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 11:06:04.027 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 11:06:04.048 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 11:06:26.300 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 11:06:26.356 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 11:08:30.789 | INFO     | app.core.middleware:dispatch:46 - Request: GET / | Client: 127.0.0.1
+2026-05-19 11:08:30.795 | INFO     | app.core.middleware:dispatch:54 - Response: GET / | Status: 200 | Duration: 0.01s
+2026-05-19 11:08:31.281 | INFO     | app.core.middleware:dispatch:46 - Request: GET /favicon.ico | Client: 127.0.0.1
+2026-05-19 11:08:31.282 | INFO     | app.core.middleware:dispatch:54 - Response: GET /favicon.ico | Status: 404 | Duration: 0.00s
+2026-05-19 11:08:49.073 | INFO     | app.core.middleware:dispatch:46 - Request: GET /docs | Client: 127.0.0.1
+2026-05-19 11:08:49.073 | INFO     | app.core.middleware:dispatch:54 - Response: GET /docs | Status: 200 | Duration: 0.00s
+2026-05-19 11:08:49.700 | INFO     | app.core.middleware:dispatch:46 - Request: GET /openapi.json | Client: 127.0.0.1
+2026-05-19 11:08:49.738 | INFO     | app.core.middleware:dispatch:54 - Response: GET /openapi.json | Status: 200 | Duration: 0.04s
+2026-05-19 11:15:00.024 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 11:15:00.069 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 11:15:00.070 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 11:18:03.819 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 11:18:03.871 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 11:18:24.979 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 11:18:25.039 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 11:19:49.967 | INFO     | app.core.middleware:dispatch:46 - Request: GET /docs | Client: 127.0.0.1
+2026-05-19 11:19:49.974 | INFO     | app.core.middleware:dispatch:54 - Response: GET /docs | Status: 200 | Duration: 0.01s
+2026-05-19 11:19:50.230 | INFO     | app.core.middleware:dispatch:46 - Request: GET /openapi.json | Client: 127.0.0.1
+2026-05-19 11:19:50.266 | INFO     | app.core.middleware:dispatch:54 - Response: GET /openapi.json | Status: 200 | Duration: 0.04s
+2026-05-19 11:20:07.238 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 11:20:07.298 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 11:20:07.298 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 11:20:34.067 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 11:20:34.086 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 11:20:34.094 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 11:20:39.777 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 11:20:39.802 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 11:20:39.804 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 11:29:00.534 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 11:29:00.546 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 11:29:31.400 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 11:29:31.404 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 11:29:32.496 | INFO     | app.core.middleware:dispatch:46 - Request: GET / | Client: 127.0.0.1
+2026-05-19 11:29:32.502 | INFO     | app.core.middleware:dispatch:54 - Response: GET / | Status: 200 | Duration: 0.01s
+2026-05-19 11:29:45.962 | INFO     | app.core.middleware:dispatch:46 - Request: GET /docs | Client: 127.0.0.1
+2026-05-19 11:29:45.964 | INFO     | app.core.middleware:dispatch:54 - Response: GET /docs | Status: 200 | Duration: 0.00s
+2026-05-19 11:29:46.095 | INFO     | app.core.middleware:dispatch:46 - Request: GET /openapi.json | Client: 127.0.0.1
+2026-05-19 11:29:46.708 | INFO     | app.core.middleware:dispatch:54 - Response: GET /openapi.json | Status: 200 | Duration: 0.61s
+2026-05-19 11:30:18.972 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 11:30:19.075 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 11:30:19.077 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 11:30:30.130 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 11:30:30.152 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 11:30:30.158 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 11:30:36.961 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 11:30:36.984 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 11:30:36.984 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 11:30:55.638 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 11:30:55.661 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 11:30:55.667 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 11:31:38.593 | INFO     | app.core.middleware:dispatch:46 - Request: GET /users | Client: 127.0.0.1
+2026-05-19 11:31:38.691 | INFO     | app.core.middleware:dispatch:54 - Response: GET /users | Status: 200 | Duration: 0.10s
+2026-05-19 11:47:04.312 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 11:47:04.329 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 11:47:30.106 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 11:47:30.110 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 11:48:22.042 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 11:48:22.057 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 11:48:44.226 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 11:48:44.237 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 11:49:09.658 | INFO     | app.core.middleware:dispatch:46 - Request: GET /docs | Client: 127.0.0.1
+2026-05-19 11:49:09.660 | INFO     | app.core.middleware:dispatch:54 - Response: GET /docs | Status: 200 | Duration: 0.00s
+2026-05-19 11:49:09.796 | INFO     | app.core.middleware:dispatch:46 - Request: GET /openapi.json | Client: 127.0.0.1
+2026-05-19 11:49:09.832 | INFO     | app.core.middleware:dispatch:54 - Response: GET /openapi.json | Status: 200 | Duration: 0.04s
+2026-05-19 11:49:39.940 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 11:49:40.061 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 11:49:40.065 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 11:53:15.429 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 11:53:15.439 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 11:54:18.107 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 11:54:18.120 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 11:54:48.351 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 11:54:48.365 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 11:54:52.643 | INFO     | app.core.middleware:dispatch:46 - Request: GET /docs | Client: 127.0.0.1
+2026-05-19 11:54:52.646 | INFO     | app.core.middleware:dispatch:54 - Response: GET /docs | Status: 200 | Duration: 0.00s
+2026-05-19 11:54:52.816 | INFO     | app.core.middleware:dispatch:46 - Request: GET /openapi.json | Client: 127.0.0.1
+2026-05-19 11:54:53.339 | INFO     | app.core.middleware:dispatch:54 - Response: GET /openapi.json | Status: 200 | Duration: 0.52s
+2026-05-19 11:55:31.145 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 11:55:31.291 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 11:55:31.294 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 11:56:02.197 | INFO     | app.core.middleware:dispatch:46 - Request: DELETE /users/1 | Client: 127.0.0.1
+2026-05-19 11:56:02.207 | INFO     | app.core.middleware:dispatch:54 - Response: DELETE /users/1 | Status: 200 | Duration: 0.01s
+2026-05-19 11:56:22.121 | INFO     | app.core.middleware:dispatch:46 - Request: DELETE /users/1 | Client: 127.0.0.1
+2026-05-19 11:56:22.122 | INFO     | app.core.middleware:dispatch:54 - Response: DELETE /users/1 | Status: 200 | Duration: 0.00s
+2026-05-19 11:57:15.028 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 11:57:15.032 | ERROR    | app.core.database:get_db:34 - Database session error: 1 validation error:
+  {'type': 'string_too_short', 'loc': ('body', 'password'), 'msg': 'String should have at least 6 characters', 'input': '1234', 'ctx': {'min_length': 6}}
+
+  File "C:\Users\piyush.c\Downloads\Project\app\routers\users.py", line 14, in create_user
+    POST /users
+2026-05-19 11:57:15.037 | WARNING  | app.core.exceptions:validation_exception_handler:49 - Validation error: [{'type': 'string_too_short', 'loc': ('body', 'password'), 'msg': 'String should have at least 6 characters', 'input': '1234', 'ctx': {'min_length': 6}}]
+2026-05-19 11:57:15.038 | INFO     | app.core.middleware:dispatch:54 - Response: POST /users | Status: 422 | Duration: 0.01s
+2026-05-19 11:57:41.054 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 11:57:41.055 | ERROR    | app.core.database:get_db:34 - Database session error: 1 validation error:
+  {'type': 'string_too_short', 'loc': ('body', 'password'), 'msg': 'String should have at least 6 characters', 'input': '1234', 'ctx': {'min_length': 6}}
+
+  File "C:\Users\piyush.c\Downloads\Project\app\routers\users.py", line 14, in create_user
+    POST /users
+2026-05-19 11:57:41.060 | WARNING  | app.core.exceptions:validation_exception_handler:49 - Validation error: [{'type': 'string_too_short', 'loc': ('body', 'password'), 'msg': 'String should have at least 6 characters', 'input': '1234', 'ctx': {'min_length': 6}}]
+2026-05-19 11:57:41.060 | INFO     | app.core.middleware:dispatch:54 - Response: POST /users | Status: 422 | Duration: 0.01s
+2026-05-19 11:57:55.371 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 11:57:55.389 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 11:57:55.389 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 11:58:15.470 | INFO     | app.core.middleware:dispatch:46 - Request: GET /docs | Client: 127.0.0.1
+2026-05-19 11:58:15.471 | INFO     | app.core.middleware:dispatch:54 - Response: GET /docs | Status: 200 | Duration: 0.00s
+2026-05-19 11:58:15.577 | INFO     | app.core.middleware:dispatch:46 - Request: GET /openapi.json | Client: 127.0.0.1
+2026-05-19 11:58:15.579 | INFO     | app.core.middleware:dispatch:54 - Response: GET /openapi.json | Status: 200 | Duration: 0.00s
+2026-05-19 11:58:29.231 | INFO     | app.core.middleware:dispatch:46 - Request: GET /users | Client: 127.0.0.1
+2026-05-19 11:58:29.245 | INFO     | app.core.middleware:dispatch:54 - Response: GET /users | Status: 200 | Duration: 0.01s
+2026-05-19 11:58:48.926 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 11:58:48.947 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 11:58:48.956 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 11:59:17.158 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 11:59:17.220 | ERROR    | app.core.database:get_db:34 - Database session error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello! Can you help me summarize a document?', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 11:59:17.222 | ERROR    | app.core.exceptions:sqlalchemy_exception_handler:57 - Database error: (psycopg2.errors.ForeignKeyViolation) insert or update on table "conversations" violates foreign key constraint "conversations_user_id_fkey"
+DETAIL:  Key (user_id)=(1) is not present in table "users".
+
+[SQL: INSERT INTO conversations (title, user_id) VALUES (%(title)s, %(user_id)s) RETURNING conversations.id]
+[parameters: {'title': 'Hello! Can you help me summarize a document?', 'user_id': 1}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-05-19 11:59:17.224 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 409 | Duration: 0.07s
+2026-05-19 11:59:57.887 | INFO     | app.core.middleware:dispatch:46 - Request: GET /conversations | Client: 127.0.0.1
+2026-05-19 11:59:57.911 | INFO     | app.core.middleware:dispatch:54 - Response: GET /conversations | Status: 200 | Duration: 0.03s
+2026-05-19 12:00:51.873 | INFO     | app.core.middleware:dispatch:46 - Request: PUT /conversations/1/messages | Client: 127.0.0.1
+2026-05-19 12:00:51.884 | ERROR    | app.core.database:get_db:34 - Database session error: 404: Conversation not found
+2026-05-19 12:00:51.886 | INFO     | app.core.middleware:dispatch:54 - Response: PUT /conversations/1/messages | Status: 404 | Duration: 0.01s
+2026-05-19 12:01:24.081 | INFO     | app.core.middleware:dispatch:46 - Request: GET /health | Client: 127.0.0.1
+2026-05-19 12:01:24.093 | INFO     | app.core.middleware:dispatch:54 - Response: GET /health | Status: 200 | Duration: 0.01s
+2026-05-19 12:09:20.178 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 12:09:20.205 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 12:09:51.553 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 12:09:51.613 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 12:09:52.021 | INFO     | app.core.middleware:dispatch:46 - Request: GET / | Client: 127.0.0.1
+2026-05-19 12:09:52.025 | INFO     | app.core.middleware:dispatch:54 - Response: GET / | Status: 200 | Duration: 0.00s
+2026-05-19 12:09:59.409 | INFO     | app.core.middleware:dispatch:46 - Request: GET /docs | Client: 127.0.0.1
+2026-05-19 12:09:59.411 | INFO     | app.core.middleware:dispatch:54 - Response: GET /docs | Status: 200 | Duration: 0.00s
+2026-05-19 12:09:59.662 | INFO     | app.core.middleware:dispatch:46 - Request: GET /openapi.json | Client: 127.0.0.1
+2026-05-19 12:09:59.715 | INFO     | app.core.middleware:dispatch:54 - Response: GET /openapi.json | Status: 200 | Duration: 0.05s
+2026-05-19 12:10:45.574 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 12:10:45.681 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 12:10:45.694 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 12:11:01.243 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 12:11:01.277 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 12:11:01.280 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 12:11:13.248 | INFO     | app.core.middleware:dispatch:46 - Request: GET /docs | Client: 127.0.0.1
+2026-05-19 12:11:13.252 | INFO     | app.core.middleware:dispatch:54 - Response: GET /docs | Status: 200 | Duration: 0.00s
+2026-05-19 12:11:13.446 | INFO     | app.core.middleware:dispatch:46 - Request: GET /openapi.json | Client: 127.0.0.1
+2026-05-19 12:11:13.447 | INFO     | app.core.middleware:dispatch:54 - Response: GET /openapi.json | Status: 200 | Duration: 0.00s
+2026-05-19 12:11:54.360 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 12:11:54.388 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 12:11:54.390 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 12:12:51.561 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 12:12:51.618 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 12:13:26.162 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 12:13:26.181 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 12:13:42.666 | INFO     | app.core.middleware:dispatch:46 - Request: GET /docs | Client: 127.0.0.1
+2026-05-19 12:13:42.668 | INFO     | app.core.middleware:dispatch:54 - Response: GET /docs | Status: 200 | Duration: 0.00s
+2026-05-19 12:13:42.758 | INFO     | app.core.middleware:dispatch:46 - Request: GET /openapi.json | Client: 127.0.0.1
+2026-05-19 12:13:42.804 | INFO     | app.core.middleware:dispatch:54 - Response: GET /openapi.json | Status: 200 | Duration: 0.05s
+2026-05-19 12:14:33.948 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 12:14:34.043 | ERROR    | app.core.database:get_db:34 - Database session error: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-05-19 12:14:34.054 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72]) | Path: /users
+2026-05-19 12:19:31.053 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 12:19:31.110 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 12:20:03.411 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 12:20:03.467 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 12:20:05.688 | INFO     | app.core.middleware:dispatch:46 - Request: GET / | Client: 127.0.0.1
+2026-05-19 12:20:05.696 | INFO     | app.core.middleware:dispatch:54 - Response: GET / | Status: 200 | Duration: 0.01s
+2026-05-19 12:20:12.509 | INFO     | app.core.middleware:dispatch:46 - Request: GET /docs | Client: 127.0.0.1
+2026-05-19 12:20:12.513 | INFO     | app.core.middleware:dispatch:54 - Response: GET /docs | Status: 200 | Duration: 0.00s
+2026-05-19 12:20:12.660 | INFO     | app.core.middleware:dispatch:46 - Request: GET /openapi.json | Client: 127.0.0.1
+2026-05-19 12:20:12.715 | INFO     | app.core.middleware:dispatch:54 - Response: GET /openapi.json | Status: 200 | Duration: 0.06s
+2026-05-19 12:20:49.683 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 12:20:50.398 | INFO     | app.core.middleware:dispatch:54 - Response: POST /users | Status: 200 | Duration: 0.72s
+2026-05-19 12:22:36.547 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 12:22:50.126 | INFO     | app.services.chat_service:chat:87 - Chat message created for conversation 12
+2026-05-19 12:22:50.130 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 200 | Duration: 13.58s
+2026-05-19 12:23:27.400 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 12:23:30.208 | INFO     | app.services.chat_service:chat:87 - Chat message created for conversation 13
+2026-05-19 12:23:30.208 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 200 | Duration: 2.81s
+2026-05-19 12:23:48.882 | INFO     | app.core.middleware:dispatch:46 - Request: GET /conversations | Client: 127.0.0.1
+2026-05-19 12:23:48.899 | INFO     | app.core.middleware:dispatch:54 - Response: GET /conversations | Status: 200 | Duration: 0.02s
+2026-05-19 12:24:46.544 | INFO     | app.core.middleware:dispatch:46 - Request: PUT /conversations/1/messages | Client: 127.0.0.1
+2026-05-19 12:24:46.559 | ERROR    | app.core.database:get_db:34 - Database session error: 404: Conversation not found
+2026-05-19 12:24:46.561 | INFO     | app.core.middleware:dispatch:54 - Response: PUT /conversations/1/messages | Status: 404 | Duration: 0.02s
+2026-05-19 12:25:39.895 | INFO     | app.core.middleware:dispatch:46 - Request: PUT /conversations/1/messages | Client: 127.0.0.1
+2026-05-19 12:25:39.904 | ERROR    | app.core.database:get_db:34 - Database session error: 404: Conversation not found
+2026-05-19 12:25:39.913 | INFO     | app.core.middleware:dispatch:54 - Response: PUT /conversations/1/messages | Status: 404 | Duration: 0.02s
+2026-05-19 12:25:56.732 | INFO     | app.core.middleware:dispatch:46 - Request: PUT /conversations/1/messages | Client: 127.0.0.1
+2026-05-19 12:25:56.741 | ERROR    | app.core.database:get_db:34 - Database session error: 404: Conversation not found
+2026-05-19 12:25:56.744 | INFO     | app.core.middleware:dispatch:54 - Response: PUT /conversations/1/messages | Status: 404 | Duration: 0.01s
+2026-05-19 12:27:01.149 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 12:27:08.926 | INFO     | app.services.chat_service:chat:87 - Chat message created for conversation 14
+2026-05-19 12:27:08.939 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 200 | Duration: 7.79s
+2026-05-19 12:27:29.237 | INFO     | app.core.middleware:dispatch:46 - Request: GET /conversations | Client: 127.0.0.1
+2026-05-19 12:27:29.246 | INFO     | app.core.middleware:dispatch:54 - Response: GET /conversations | Status: 200 | Duration: 0.01s
+2026-05-19 12:27:51.104 | INFO     | app.core.middleware:dispatch:46 - Request: GET /conversations/14 | Client: 127.0.0.1
+2026-05-19 12:27:51.119 | INFO     | app.core.middleware:dispatch:54 - Response: GET /conversations/14 | Status: 200 | Duration: 0.01s
+2026-05-19 12:28:19.398 | INFO     | app.core.middleware:dispatch:46 - Request: PUT /conversations/14/messages | Client: 127.0.0.1
+2026-05-19 12:28:23.911 | INFO     | app.services.chat_service:chat:87 - Chat message created for conversation 14
+2026-05-19 12:28:23.911 | INFO     | app.core.middleware:dispatch:54 - Response: PUT /conversations/14/messages | Status: 200 | Duration: 4.52s
+2026-05-19 12:28:43.637 | INFO     | app.core.middleware:dispatch:46 - Request: GET /users | Client: 127.0.0.1
+2026-05-19 12:28:43.641 | INFO     | app.core.middleware:dispatch:54 - Response: GET /users | Status: 200 | Duration: 0.00s
+2026-05-19 12:30:11.011 | INFO     | app.core.middleware:dispatch:46 - Request: PUT /messages/14 | Client: 127.0.0.1
+2026-05-19 12:30:11.033 | ERROR    | app.core.database:get_db:34 - Database session error: 404: Message not found
+2026-05-19 12:30:11.033 | INFO     | app.core.middleware:dispatch:54 - Response: PUT /messages/14 | Status: 404 | Duration: 0.02s
+2026-05-19 12:32:22.981 | INFO     | app.core.middleware:dispatch:46 - Request: PUT /messages/14 | Client: 127.0.0.1
+2026-05-19 12:32:23.032 | ERROR    | app.core.database:get_db:34 - Database session error: 2 validation errors:
+  {'type': 'missing', 'loc': ('body', 'user_id'), 'msg': 'Field required', 'input': {'conversation_id': 14, 'user_message_id': 5, 'assistant_message_id': 6, 'response': '...'}}
+  {'type': 'missing', 'loc': ('body', 'content'), 'msg': 'Field required', 'input': {'conversation_id': 14, 'user_message_id': 5, 'assistant_message_id': 6, 'response': '...'}}
+
+  File "C:\Users\piyush.c\Downloads\Project\app\routers\messages.py", line 20, in update_message
+    PUT /messages/{message_id}
+2026-05-19 12:32:23.036 | WARNING  | app.core.exceptions:validation_exception_handler:49 - Validation error: [{'type': 'missing', 'loc': ('body', 'user_id'), 'msg': 'Field required', 'input': {'conversation_id': 14, 'user_message_id': 5, 'assistant_message_id': 6, 'response': '...'}}, {'type': 'missing', 'loc': ('body', 'content'), 'msg': 'Field required', 'input': {'conversation_id': 14, 'user_message_id': 5, 'assistant_message_id': 6, 'response': '...'}}]
+2026-05-19 12:32:23.036 | INFO     | app.core.middleware:dispatch:54 - Response: PUT /messages/14 | Status: 422 | Duration: 0.06s
+2026-05-19 12:32:59.169 | INFO     | app.core.middleware:dispatch:46 - Request: PUT /messages/14 | Client: 127.0.0.1
+2026-05-19 12:32:59.179 | ERROR    | app.core.database:get_db:34 - Database session error: 404: Message not found
+2026-05-19 12:32:59.182 | INFO     | app.core.middleware:dispatch:54 - Response: PUT /messages/14 | Status: 404 | Duration: 0.01s
+2026-05-19 12:33:43.687 | INFO     | app.core.middleware:dispatch:46 - Request: PUT /messages/5 | Client: 127.0.0.1
+2026-05-19 12:33:43.700 | ERROR    | app.core.database:get_db:34 - Database session error: 404: Conversation not found
+2026-05-19 12:33:43.700 | INFO     | app.core.middleware:dispatch:54 - Response: PUT /messages/5 | Status: 404 | Duration: 0.01s
+2026-05-19 12:33:54.752 | INFO     | app.core.middleware:dispatch:46 - Request: PUT /messages/6 | Client: 127.0.0.1
+2026-05-19 12:33:54.768 | ERROR    | app.core.database:get_db:34 - Database session error: 404: Conversation not found
+2026-05-19 12:33:54.768 | INFO     | app.core.middleware:dispatch:54 - Response: PUT /messages/6 | Status: 404 | Duration: 0.02s
+2026-05-19 12:35:06.396 | INFO     | app.core.middleware:dispatch:46 - Request: PUT /messages/6 | Client: 127.0.0.1
+2026-05-19 12:35:06.514 | INFO     | app.core.middleware:dispatch:54 - Response: PUT /messages/6 | Status: 200 | Duration: 0.12s
+2026-05-19 13:12:11.244 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 13:12:15.695 | INFO     | app.services.chat_service:chat:87 - Chat message created for conversation 15
+2026-05-19 13:12:15.695 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 200 | Duration: 4.45s
+2026-05-19 13:13:20.730 | INFO     | app.core.middleware:dispatch:46 - Request: POST /documents/upload | Client: 127.0.0.1
+2026-05-19 13:13:49.165 | INFO     | app.core.middleware:dispatch:54 - Response: POST /documents/upload | Status: 200 | Duration: 28.44s
+2026-05-19 13:15:01.135 | INFO     | app.core.middleware:dispatch:46 - Request: POST /documents/chat | Client: 127.0.0.1
+2026-05-19 13:15:15.380 | INFO     | app.services.chat_service:chat:87 - Chat message created for conversation 15
+2026-05-19 13:15:15.380 | INFO     | app.core.middleware:dispatch:54 - Response: POST /documents/chat | Status: 200 | Duration: 14.24s
+2026-05-19 13:16:22.618 | INFO     | app.core.middleware:dispatch:46 - Request: POST /documents/chat | Client: 127.0.0.1
+2026-05-19 13:16:38.491 | INFO     | app.services.chat_service:chat:87 - Chat message created for conversation 15
+2026-05-19 13:16:38.491 | INFO     | app.core.middleware:dispatch:54 - Response: POST /documents/chat | Status: 200 | Duration: 15.87s
+2026-05-19 13:22:40.359 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 13:22:40.377 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 13:23:05.227 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 13:23:05.284 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 13:23:37.577 | INFO     | app.core.middleware:dispatch:46 - Request: POST /documents/chat | Client: 127.0.0.1
+2026-05-19 13:23:55.103 | INFO     | app.services.chat_service:chat:87 - Chat message created for conversation 15
+2026-05-19 13:23:55.103 | INFO     | app.core.middleware:dispatch:54 - Response: POST /documents/chat | Status: 200 | Duration: 17.53s
+2026-05-19 13:24:05.019 | INFO     | app.core.middleware:dispatch:46 - Request: POST /documents/upload | Client: 127.0.0.1
+2026-05-19 13:24:18.004 | INFO     | app.core.middleware:dispatch:54 - Response: POST /documents/upload | Status: 200 | Duration: 12.99s
+2026-05-19 13:24:34.277 | INFO     | app.core.middleware:dispatch:46 - Request: POST /documents/chat | Client: 127.0.0.1
+2026-05-19 13:24:51.822 | INFO     | app.services.chat_service:chat:87 - Chat message created for conversation 15
+2026-05-19 13:24:51.828 | INFO     | app.core.middleware:dispatch:54 - Response: POST /documents/chat | Status: 200 | Duration: 17.55s
+2026-05-19 13:27:13.385 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 13:27:13.400 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 13:27:42.976 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 13:27:43.034 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 13:27:43.383 | INFO     | app.core.middleware:dispatch:46 - Request: POST /documents/chat | Client: 127.0.0.1
+2026-05-19 13:27:59.256 | INFO     | app.services.chat_service:chat:87 - Chat message created for conversation 15
+2026-05-19 13:27:59.261 | INFO     | app.core.middleware:dispatch:54 - Response: POST /documents/chat | Status: 200 | Duration: 15.88s
+2026-05-19 13:28:26.782 | INFO     | app.core.middleware:dispatch:46 - Request: POST /documents/chat | Client: 127.0.0.1
+2026-05-19 13:28:45.195 | INFO     | app.services.chat_service:chat:87 - Chat message created for conversation 15
+2026-05-19 13:28:45.197 | INFO     | app.core.middleware:dispatch:54 - Response: POST /documents/chat | Status: 200 | Duration: 18.41s
+2026-05-19 14:51:11.105 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 14:51:11.118 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 14:51:26.100 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 14:51:26.114 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 14:51:49.632 | INFO     | app.core.middleware:dispatch:46 - Request: GET / | Client: 127.0.0.1
+2026-05-19 14:51:49.640 | INFO     | app.core.middleware:dispatch:54 - Response: GET / | Status: 200 | Duration: 0.01s
+2026-05-19 14:51:55.551 | INFO     | app.core.middleware:dispatch:46 - Request: GET /docs | Client: 127.0.0.1
+2026-05-19 14:51:55.552 | INFO     | app.core.middleware:dispatch:54 - Response: GET /docs | Status: 200 | Duration: 0.00s
+2026-05-19 14:51:55.660 | INFO     | app.core.middleware:dispatch:46 - Request: GET /openapi.json | Client: 127.0.0.1
+2026-05-19 14:51:55.694 | INFO     | app.core.middleware:dispatch:54 - Response: GET /openapi.json | Status: 200 | Duration: 0.03s
+2026-05-19 14:52:08.237 | INFO     | app.core.middleware:dispatch:46 - Request: GET /users | Client: 127.0.0.1
+2026-05-19 14:52:08.282 | INFO     | app.core.middleware:dispatch:54 - Response: GET /users | Status: 200 | Duration: 0.05s
+2026-05-19 14:52:57.038 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 14:52:57.416 | INFO     | app.core.middleware:dispatch:54 - Response: POST /users | Status: 200 | Duration: 0.38s
+2026-05-19 14:53:52.145 | INFO     | app.core.middleware:dispatch:46 - Request: POST /conversations | Client: 127.0.0.1
+2026-05-19 14:53:58.824 | INFO     | app.services.chat_service:chat:88 - Chat message created for conversation 16
+2026-05-19 14:53:58.825 | INFO     | app.core.middleware:dispatch:54 - Response: POST /conversations | Status: 200 | Duration: 6.68s
+2026-05-19 14:54:47.045 | INFO     | app.core.middleware:dispatch:46 - Request: POST /documents/upload | Client: 127.0.0.1
+2026-05-19 14:54:56.905 | INFO     | app.core.middleware:dispatch:54 - Response: POST /documents/upload | Status: 200 | Duration: 9.86s
+2026-05-19 14:55:18.723 | INFO     | app.core.middleware:dispatch:46 - Request: POST /documents/chat | Client: 127.0.0.1
+2026-05-19 14:55:34.400 | INFO     | app.services.chat_service:chat:88 - Chat message created for conversation 16
+2026-05-19 14:55:34.402 | INFO     | app.core.middleware:dispatch:54 - Response: POST /documents/chat | Status: 200 | Duration: 15.68s
+2026-05-19 14:58:20.673 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 14:58:20.681 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 14:59:01.554 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 14:59:01.563 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 14:59:22.798 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 14:59:22.807 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 14:59:44.529 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 14:59:44.540 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 15:00:02.839 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 15:00:02.846 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 15:07:18.834 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 15:07:18.851 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 15:07:42.084 | INFO     | app.core.database:initialize_database:44 - Database tables created successfully
+2026-05-19 15:07:42.093 | INFO     | app.core.database:initialize_database:51 - Database schema initialized
+2026-05-19 15:07:42.164 | INFO     | app.core.middleware:dispatch:46 - Request: GET / | Client: 127.0.0.1
+2026-05-19 15:07:42.168 | INFO     | app.core.middleware:dispatch:54 - Response: GET / | Status: 200 | Duration: 0.00s
+2026-05-19 15:07:52.779 | INFO     | app.core.middleware:dispatch:46 - Request: GET /docs | Client: 127.0.0.1
+2026-05-19 15:07:52.781 | INFO     | app.core.middleware:dispatch:54 - Response: GET /docs | Status: 200 | Duration: 0.00s
+2026-05-19 15:07:53.330 | INFO     | app.core.middleware:dispatch:46 - Request: GET /openapi.json | Client: 127.0.0.1
+2026-05-19 15:07:53.424 | INFO     | app.core.middleware:dispatch:54 - Response: GET /openapi.json | Status: 200 | Duration: 0.09s
+2026-05-19 15:08:25.330 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 15:08:25.552 | ERROR    | app.core.database:get_db:34 - Database session error: 1 validation error:
+  {'type': 'value_error', 'loc': ('body', 'email'), 'msg': 'Value error, Email must end with @intimetec.com', 'input': 'john@example.com', 'ctx': {'error': ValueError('Email must end with @intimetec.com')}}
+
+  File "C:\Users\piyush.c\Downloads\Project\app\routers\users.py", line 14, in create_user
+    POST /users
+2026-05-19 15:08:25.555 | WARNING  | app.core.exceptions:validation_exception_handler:49 - Validation error: [{'type': 'value_error', 'loc': ('body', 'email'), 'msg': 'Value error, Email must end with @intimetec.com', 'input': 'john@example.com', 'ctx': {'error': ValueError('Email must end with @intimetec.com')}}]
+2026-05-19 15:08:25.557 | ERROR    | app.core.exceptions:general_exception_handler:72 - Unhandled exception: Object of type ValueError is not JSON serializable | Path: /users
+2026-05-19 15:08:58.750 | INFO     | app.core.middleware:dispatch:46 - Request: POST /users | Client: 127.0.0.1
+2026-05-19 15:08:59.285 | INFO     | app.core.middleware:dispatch:54 - Response: POST /users | Status: 200 | Duration: 0.53s
+2026-05-19 15:09:29.626 | INFO     | app.core.middleware:dispatch:46 - Request: GET /users | Client: 127.0.0.1
+2026-05-19 15:09:29.636 | INFO     | app.core.middleware:dispatch:54 - Response: GET /users | Status: 200 | Duration: 0.01s
+2026-05-19 15:10:11.089 | INFO     | app.core.middleware:dispatch:46 - Request: POST /documents/chat | Client: 127.0.0.1
+2026-05-19 15:10:34.118 | INFO     | app.services.chat_service:chat:91 - Chat message created for conversation 16
+2026-05-19 15:10:34.122 | INFO     | app.core.middleware:dispatch:54 - Response: POST /documents/chat | Status: 200 | Duration: 23.03s
+2026-05-19 15:11:07.795 | INFO     | app.core.middleware:dispatch:46 - Request: GET /openapi.json | Client: 127.0.0.1
+2026-05-19 15:11:07.798 | INFO     | app.core.middleware:dispatch:54 - Response: GET /openapi.json | Status: 200 | Duration: 0.00s
